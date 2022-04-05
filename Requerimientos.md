@@ -1,0 +1,3 @@
+| Código| Descripción | Usuario | Desarrollador | 
+|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| RQ01 | La aplicacion consiste en poder administrar una tarjeta de credito; para poder ser creada la tarjeta debera el cliente dar datos como numero y tipo de identificacion, nombre completo y salario actual. Consiguiente a esto el sistema procede a crearle un numero de tarjeta que puede ser VISA o MASTER de 16 digitos junto a un salario y fecha de creacion. Por ultimo el sistema creara un cupo que sera el doble o triple del salario| ANDRES PUENTES | SANTIAGO PARADA VELA |
